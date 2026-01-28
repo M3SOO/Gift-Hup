@@ -1,0 +1,173 @@
+/* Start Global Rouls */
+:root{
+ --color-first:#963e0f;
+ --color-secound:#fff3e3;
+ --color-third:#ffedca;
+ --color-fourth:#ffeac4;
+}
+
+/* Start Global Componants */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  
+}
+
+html {
+  font-family: "Open Sans", sans-serif;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* My Classes */
+
+.ms-10{
+  margin-left: 10px !important;
+}
+
+.p-5px{
+  padding: 5px;
+}
+
+.outline-none{
+  outline: none;
+}
+
+.active1{
+  background: var(--color-first);
+  color: white !important;
+  border-radius: 5px;
+  padding:10px !important ;
+}
+
+.main-button{
+  background: var(--color-fourth);
+  border: 1px solid var(--color-first);
+  color: var(--color-first);
+}
+
+.main-button:hover{
+  background: var(--color-first);
+  color: var(--color-fourth);
+}
+
+/* navebar */
+.Nav_Down .container-fluid button{
+  padding-top: 1px !important;
+  padding-bottom: 1px !important;
+}
+
+.navbar-toggler{
+  color: transparent !important;
+}
+
+.input-search input{
+  width: 300px;
+}
+
+.input-search:has(input:focus) {
+  outline: 3px solid rgba(151, 151, 151, 0.418);
+}
+
+.input-search i{
+  color:rgb(133, 132, 132);
+}
+
+.Cart:hover , .Nav_Down button:hover{
+  background: rgba(240, 239, 239, 0.301);
+}
+
+@media(max-width:767px){
+  .navbar{
+    border:none !important;
+  }
+}
+
+/* Start Landing */
+.sec-landing{
+  background: #fff3e3;
+}
+
+.landing-left h3{
+  font-size: 50px;
+}
+
+.landing-left p{
+  color: rgb(156, 156, 156) ;
+}
+
+.landing-right img{
+  animation: trik-trak 5s linear infinite;
+}
+
+@keyframes trik-trak {
+  0% , 100%{ top:-25px;}
+  50%{ top:25px;}
+}
+
+
+/* Shop */
+
+.Shop .head-slider p{
+  font-size: 1.8rem !important;
+  background: var(--color-third);
+}
+
+.carousel-item .row div{
+  height: 100% !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}    
+
+.carousel-item .row div a {
+  height: 200px !important;
+  width: 100% !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-third);
+  color: black;
+  border-radius: 10px;
+  flex-direction: column;
+  text-decoration: none;
+}    
+
+.carousel-item .row div a i{
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+.carousel-item .row div:hover a i , .carousel-item .row div:hover a h3{
+  color: #963e0f;
+}
+
+#carouselExampleInterval button{
+  width: fit-content;
+  height: fit-content;
+  align-self: center;
+}
+
+
+/* start Special-Offers */
+.Special-Offers{
+  background: var(--color-secound);
+}
+
+.so-img img{
+  box-shadow: 0px 4px 20px 5px #d9b279;
+}
+
+/* footer */
+.Footer-Top
+{
+  background: var(--color-secound);
+}
+.Footer-Bottom{
+  font-size: 14px !important;
+}

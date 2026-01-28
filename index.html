@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GiftHub</title>
+    <link rel="shortcut icon" href="./images/gift-box-with-a-bow_66834.png" type="image/x-icon">
+    <!-- reset Value -->
+    <link rel="stylesheet" href="./css/Normalize.css" />
+    <!-- BootStrap CSS -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- Font Awsome CSS -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- MY STYLE CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header id="Home">
+      <!-- Start Header -->
+      <section class=" bg-white pb-2 ">
+        <div
+          class="container justify-content-between align-items-center d-flex d-md-block"
+        >
+          <div
+            class="Nav-Top d-flex justify-content-between align-items-center p-md-3 ps-0 w-100 me-2 me-md-0 px-md-0" 
+          >
+            <a href="#" class="Logo d-flex text-decoration-none text-black">
+              <i class="fa-solid fs-5 fa-gift"></i>
+              <h1 class="fs-6 m-0 ms-10">GiftHub</h1>
+            </a>
+            <div
+              class="input-search ps-3 pe-3 rounded-1 bg-light d-none d-md-block"
+            >
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                class="border-0 outline-none bg-transparent fs-6 fw-light p-5px"
+                type="text"
+                name="Search"
+                id="Search"
+                placeholder="Search for gift..."
+              />
+            </div>
+            <div class="Cart border fs-6 px-3 py-1 rounded">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+          </div>
+          <div class="Nav_Down">
+            <nav class="navbar navbar-expand-md border-top p-md-3 fw-light px-md-0">
+              <div class="container-fluid p-0">
+                <button
+                  class="navbar-toggler"
+                  type="button"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#offcanvasNavbar"
+                  aria-controls="offcanvasNavbar"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div
+                  class="offcanvas offcanvas-end"
+                  tabindex="-1"
+                  id="offcanvasNavbar"
+                  aria-labelledby="offcanvasNavbarLabel"
+                >
+                  <div class="offcanvas-header">
+                    <i class="fa-solid fs-5 fa-gift"></i>
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                      GiftHub
+                    </h5>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="offcanvas"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="offcanvas-body">
+                    <ul class="navbar-nav flex-grow-1 pe-3">
+                      <li class="nav-item">
+                        <a class="nav-link active1" aria-current="page" href="#Home" >Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#Shop"
+                          >Shop</a
+                        >
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#Special-Offers"
+                          >Special Offers</a
+                        >
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#About"
+                          >About</a
+                        >
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+        <div class="input-search mb-4 pe-3 rounded-1 bg-light d-flex align-items-center d-md-none container-sm"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            class="border-0 outline-none bg-transparent fs-6 p-5px w-100 fw-light"
+            type="text"
+            name="Search"
+            id="Search"
+            placeholder="Search for gift..."
+          />
+        </div>
+      </section>
+      <!-- Start landing -->
+      <section class="sec-landing w-100" >
+        <div class="landing container d-block d-lg-flex py-5">
+          <div
+            class="landing-left w-100 py-5 align-items-lg-start pe-2 d-flex justify-content-center align-items-center flex-column"
+          >
+            <h3 class="text-center text-lg-start">
+              Find the Perfect Gift for Every Occasion
+            </h3>
+            <p class="fs-6 lh-sm text-center text-lg-start">
+              Discover unique and thoughtful gifts that will make your loved
+              ones smile. From personalized treasures to timeless classics, we
+              have something special for everyone.
+            </p>
+            <div class="btn-box d-flex ">
+              <button type="button" class="btn main-button fs-6 fw-bold me-3">Shop Now</button>
+              <button type="button" class="btn main-button fs-6 fw-bold">Gift Guide</button>
+            </div>
+          </div>
+          <div class="landing-right w-100 position-relative d-none d-lg-block">
+            <img
+              src="./images/banar.png"
+              alt=""
+              class="h-100 w-100 rounded position-absolute "
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Start Content Shop-->
+      <section
+        id="Shop"
+        class="Shop w-100 py-5 container"
+      >
+        <div class="head-slider pb-5 w-100">
+          <p class="d-inline py-1 px-4"> Shop by Category</p>
+        </div>
+        <div class="slider-Shop">
+          <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active" data-bs-interval="10000">
+                <div class="row row-gap-3 text-center ">
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-solid fa-cake-candles"></i>
+                      <h3>Birthday</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-regular fa-gem"></i>
+                      <h3>Wedding</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-brands fa-playstation"></i>
+                      <h3>Kids</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-solid fa-face-grin-stars"></i>
+                      <h3>Personalized</h3>
+                    </a>
+                  </div>
+                  
+                </div>
+              </div>
+              <div class="carousel-item " data-bs-interval="2000">
+                <div class="row row-gap-3 text-center">
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-regular fa-gem"></i>
+                      <h3>Wedding</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-solid fa-cake-candles"></i>
+                      <h3>Birthday</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-solid fa-face-grin-stars"></i>
+                      <h3>Personalized</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-brands fa-playstation"></i>
+                      <h3>Kids</h3>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item " data-bs-interval="3000">
+                <div class="row row-gap-3 text-center">
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-brands fa-playstation"></i>
+                      <h3>Kids</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-regular fa-gem"></i>
+                      <h3>Wedding</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-solid fa-face-grin-stars"></i>
+                      <h3>Personalized</h3>
+                    </a>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <a href="#">
+                      <i class="fa-solid fa-cake-candles"></i>
+                      <h3>Birthday</h3>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev justify-content-start ms-3" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon bg-danger rounded-circle" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next justify-content-end me-3" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+              <span class="carousel-control-next-icon bg-danger rounded-circle" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Start Content Special Offers-->
+      <section
+        id="Special-Offers"
+        class="Special-Offers w-100 py-5 "
+      >
+       <div class="SO-content container">
+          <div class="row flex-column-reverse flex-md-row align-items-center">
+            <div class="col-md-6 text-center ">
+              <div class="so-img w-100 h-50 text-center">
+                <img class="w-50 h-100" src="./images/spicial.png" alt="Secial Gift">
+              </div>
+              <div class="OS-img-content mt-4">
+                <p class="h1 mb-4">View Offers</p>
+                <button class="btn main-button fs-3">Shop Offers</button>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <p class="h1">Special Offers</p>
+              <p class="fs-5 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque ex laborum modi doloribus rerum illo quidem quod eligendi iste nostrum impedit, beatae in inventore et nam enim, sit facere reprehenderit minus quaerat magnam provident nemo totam explicabo? Laboriosam impedit, maiores atque suscipit consequuntur mollitia, voluptatibus, delectus officiis nam distinctio incidunt!</p>
+              <p class="fs-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis laudantium dolore rem assumenda mollitia, rerum neque expedita quis suscipit in asperiores quibusdam beatae labore consequatur nostrum atque quaerat omnis porro!</p>
+            </div>
+          </div>
+       </div>
+      </section>
+      <!-- Start Content About-->
+      <section
+        id="About"
+        class="About w-100 py-5"
+      >
+        <div class="SO-content container-sm">
+          <div class="row flex-column-lg-reverse flex-md-row-reverse align-items-center">
+            <div class="col-md-6 text-center  ">
+              <div class="so-img w-100 h-50 text-center">
+                <img class="w-100 h-100" src="./images/AboutUs.png" alt="Secial Gift">
+              </div>
+            </div>
+            <div class="col-md-6 text-center text-md-start pt-5 pt-md-0">
+              <p class="h1">About Us</p>
+              <p class="fs-5 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, laudantium dolores, rerum nostrum nemo neque incidunt quibusdam quisquam quo maxime assumenda laboriosam esse earum odit?</p>
+            </div>
+          </div>
+       </div>
+      </section>
+      <!-- Start Footer-->
+      <section class="sec-Footer w-100 pt-5">
+        <div class="Footer-Top pt-5">
+          <div class="container text-center border-bottom border-light-subtle text-secondary">
+            <div class="row align-items-start">
+              <div class="col-lg-3 col-md-6 col-12 mb-3">
+                <div class="Logo d-flex text-black mb-2">
+                  <i class="fa-solid fs-5 fa-gift"></i>
+                  <p class="h1 fs-6 m-0 ms-10">GiftHub</p>
+                </div>
+                <p class="text-start text-secondary fs-6 lh-sm ">Your one-stop destination for thoughtful gifts that create lasting memories.</p>
+              </div>
+              <div class="col-lg-3 col-md-6 col-12 mb-3 text-black">
+                <p class="h1 fs-6 text-start">Quick Links</p>
+                <ul class="ps-0 ms-0">
+                  <li class="text-start p-1 border-bottom border-light-subtle"><i class="fa-solid fa-location-arrow pe-4"></i><a href="#" class="fs-6 text-secondary text-decoration-none ">About Us</a></li>
+                  <li class="text-start p-1 border-bottom border-light-subtle"><i class="fa-solid fa-location-arrow pe-4"></i><a href="#" class="fs-6 text-secondary text-decoration-none ">Gift Guide</a></li>
+                  <li class="text-start p-1 border-bottom border-light-subtle"><i class="fa-solid fa-location-arrow pe-4"></i><a href="#" class="fs-6 text-secondary text-decoration-none ">Custom Order</a></li>
+                  <li class="text-start p-1  "><i class="fa-solid fa-location-arrow pe-4"></i><a href="#" class="fs-6 text-secondary text-decoration-none ">Track Order</a></li>
+                </ul>
+              </div>
+              <div class="col-lg-3 col-md-6 col-12 mb-3 text-black">
+                <p class="h1 fs-6 text-start ">Customer Service</p>
+                <ul class="ps-0 ms-0">
+                  <li class="text-start p-1 border-bottom border-light-subtle"><i class="fa-solid fa-location-arrow pe-4"></i><a href="#" class="fs-6 text-secondary text-decoration-none ">Shipping Info</a></li>
+                  <li class="text-start p-1 border-bottom border-light-subtle"><i class="fa-solid fa-location-arrow pe-4"></i><a href="#" class="fs-6 text-secondary text-decoration-none ">Returns & Exchanges</a></li>
+                  <li class="text-start p-1 border-bottom border-light-subtle"><i class="fa-solid fa-location-arrow pe-4"></i><a href="#" class="fs-6 text-secondary text-decoration-none ">Size Guide</a></li>
+                  <li class="text-start p-1  "><i class="fa-solid fa-location-arrow pe-4"></i><a href="#" class="fs-6 text-secondary text-decoration-none ">FAQ</a></li>
+                </ul>
+              </div>
+              <div class="col-lg-3 col-md-6 col-12 mb-3">
+                <p class="h1 fs-6 text-start text-black">Stay Updated</p>
+                <p class="text-start text-secondary fs-6 lh-sm">Get exclusive offers and gift ideas delivered to your inbox.</p>
+                <div class="form">
+                  <form action="" class="d-flex">
+                    <input type="email" name="email" id="email" class="form-control me-2">
+                    <input type="submit" value="Subscribe" class="btn main-button p-1">
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="Footer-Bottom pt-4 pb-2">
+          <div class="container-md d-flex justify-content-center flex-wrap justify-content-md-between align-items-center ">
+            <div class="contact-us me-2">
+              <ul class="d-flex gap-3 m-0 p-0 justify-content-center flex-wrap ">
+                <li class="text-secondary ">
+                  <p class="mb-0  fw-lighter text-center text-nowrap"><i class="fa-solid fa-location-dot "></i> 123 Gift Street, Present City</p>
+                </li>
+                <li class="text-secondary ">
+                  <p class="mb-0  fw-lighter text-center text-nowrap"><i class="fa-solid fa-phone "></i> (555) 123-GIFT</p>
+                </li>
+                <li class="text-secondary ">
+                  <p class="mb-0  fw-lighter text-center text-nowrap"><i class="fa-solid fa-envelope "></i> hello@gifthub.com</p>
+                </li>
+              </ul>
+            </div>
+            <div class="information text-secondary align-items-center my-4 my-sm-0">
+              <p class="m-0" >Made with <i class="fa-solid fa-heart text-danger"></i> for KH.Saidam</p>
+            </div>
+          </div>
+          <p class="text-center text-secondary py-sm-2 mb-0">&copy; 2026 GiftHub. All rights reserved.</p>
+        </div>
+      </section>
+    </header>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
